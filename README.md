@@ -248,4 +248,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/aviralpratap/LEETCODE-SOLUTIONS/tree/master/1791-find-center-of-star-graph) |
+## Tree
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/aviralpratap/LEETCODE-SOLUTIONS/tree/master/0101-symmetric-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/aviralpratap/LEETCODE-SOLUTIONS/tree/master/0101-symmetric-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/aviralpratap/LEETCODE-SOLUTIONS/tree/master/0101-symmetric-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/aviralpratap/LEETCODE-SOLUTIONS/tree/master/0101-symmetric-tree) |
 <!---LeetCode Topics End-->
